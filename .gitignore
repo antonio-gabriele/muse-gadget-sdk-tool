@@ -1,0 +1,9 @@
+target/
+*.done
+*.pid
+tokens.json
+yt_auth.json
+safety-code.txt
+.homeauto-tools.env
+__pycache__/
+*.pyc
